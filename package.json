@@ -42,11 +42,11 @@
     "eslint": "^10.17.0",
     "esno": "^4.8.0",
     "fast-glob": "^3.3.3",
-    "magic-string": "^1.4.5",
-    "rimraf": "^6.1.5",
+    "magic-string": "^1.5.2",
+    "rimraf": "^6.1.6",
     "tsup": "^9.0.0",
     "typescript": "^5.9.3",
     "unbuild": "^3.6.1",
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   }
 }
